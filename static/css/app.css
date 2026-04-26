@@ -1,0 +1,11 @@
+.bg-soft {
+  background: #f6f7fb;
+}
+
+.break-all {
+  word-break: break-all;
+}
+
+.prewrap {
+  white-space: pre-wrap;
+}
